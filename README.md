@@ -40,6 +40,7 @@ Certifications:
 
 [![](./assets/microsoft-certified-azure-fundamentals.png)](https://www.credly.com/badges/ec9f055e-1f32-4d41-8c03-eb3885924632/public_url)
 [![](./assets/aws-certified-cloud-practitioner.png)](https://www.credly.com/badges/b86eaf40-e9c4-4187-8aec-35af26058361/public_url)
+[![AWS Certified Solutions Architect – Associate](./assets/aws-certified-solutions-architect-associate.png)](https://www.credly.com/badges/400c9948-72ce-4328-b35d-6ec704a203c3/public_url)
 [![](./assets/aws-partner-accreditation-technical.png)](https://www.credly.com/badges/43c62cf9-51fd-4703-ba17-80574538e097/public_url)
 [![](./assets/aws-partner-generative-ai-essentials-business.png)](https://www.credly.com/badges/9550e135-79ad-4c1b-ace2-e5d4c4f5b42d/public_url)
 [![](./assets/aws-knowledge-cloud-essentials.png)](https://www.credly.com/badges/d07bba10-b20e-4a35-961d-3f94bb841a42/public_url)
